@@ -31,10 +31,10 @@ function Home() {
       const params = new URLSearchParams(fragment);
       const partyId = params.get("party");
       const ringId = params.get("ring");
-      const partyExists = parties.some((party) => party.id === partyId);
-      const ringExists = rings.some((ring) => ring.id === ringId);
-      if (partyExists && ringExists) {
-        setSelection({ partyId: partyId!, ringId: ringId! } as Selection);
+      const party = parties.find((entry) => entry.id === partyId);
+      const ring = rings.find((entry) => entry.id === ringId);
+      if (party && ring) {
+        setSelection({ partyId: party.id, ringId: ring.id });
       }
     }
   }, []);
