@@ -1,7 +1,8 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink } from "lucide-react";
 import {
+  obligations,
   parties,
   resolveCell,
   rings,
@@ -19,6 +20,33 @@ function Home() {
     ringId: "reply",
   });
   const [filter, setFilter] = useState<Status | null>(null);
+
+  useEffect(() => {
+    const fragment = window.location.hash.slice(1);
+    if (fragment === "vale-council") {
+      setSelection({ partyId: "llandough", ringId: "complaint" });
+      return;
+    }
+    if (fragment.startsWith("party=")) {
+      const params = new URLSearchParams(fragment);
+      const partyId = params.get("party");
+      const ringId = params.get("ring");
+      const partyExists = parties.some((party) => party.id === partyId);
+      const ringExists = rings.some((ring) => ring.id === ringId);
+      if (partyExists && ringExists) {
+        setSelection({ partyId: partyId!, ringId: ringId! } as Selection);
+      }
+    }
+  }, []);
+
+  const selectCell = (next: Selection) => {
+    setSelection(next);
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${window.location.search}#party=${next.partyId}&ring=${next.ringId}`,
+    );
+  };
 
   const selected = useMemo(() => {
     if (!selection) return null;
@@ -109,9 +137,67 @@ function Home() {
         Use “destroyed” only when the evidence supports permanent loss; an unsuccessful search belongs under “missing”.
       </p>
 
+      <section
+        aria-labelledby="outstanding-actions-heading"
+        className="rounded-2xl border border-line bg-surface p-4"
+      >
+        <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="outstanding-actions-heading" className="font-serif text-xl text-fg">
+            Outstanding actions
+          </h2>
+          <p className="text-xs text-muted">
+            Requests, deadlines and drafts are tracked separately from historical evidence.
+          </p>
+        </div>
+        <div className="grid gap-2 md:grid-cols-2 xl:grid-cols-3">
+          {obligations.map((item) => {
+            const party = parties.find((entry) => entry.id === item.partyId);
+            const statusLabel = {
+              awaiting: "Awaiting response",
+              requested: "Requested",
+              deadline: "Deadline",
+              draft: "Draft — not sent",
+            }[item.status];
+            return (
+              <article
+                key={`${item.partyId}-${item.title}`}
+                className="rounded-xl border border-line bg-paper p-3 text-dormant-ink"
+              >
+                <div className="mb-1 flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-[11px] uppercase tracking-wide text-faint">
+                    {party?.short ?? item.partyId}
+                  </span>
+                  <span className="rounded-full border border-line px-2 py-0.5 text-[11px] text-muted">
+                    {statusLabel}
+                  </span>
+                </div>
+                <h3 className="text-sm font-medium leading-snug">{item.title}</h3>
+                <p className="mt-1 text-xs leading-relaxed text-muted">{item.detail}</p>
+                {item.deadline && (
+                  <p className="mt-2 text-xs font-medium tabular-nums">
+                    Follow-up: {item.deadline}
+                  </p>
+                )}
+                {item.url && (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-2 inline-flex text-xs text-brass-ink underline underline-offset-4"
+                  >
+                    Open correspondence
+                    <ExternalLink className="ml-1 size-3" aria-hidden />
+                  </a>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
       <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-stretch">
         <section className="aspect-square w-full" aria-label="Ring chart">
-          <RingWheel selection={selection} onSelect={setSelection} filter={filter} />
+          <RingWheel selection={selection} onSelect={selectCell} filter={filter} />
         </section>
 
         <aside className="flex min-h-0 flex-col gap-3">
@@ -199,7 +285,7 @@ function Home() {
                           title={`${ring.name}: ${cell.title}`}
                           aria-label={`${party.short}, ${ring.name}, ${cell.title}`}
                           aria-pressed={on}
-                          onClick={() => setSelection({ partyId: party.id, ringId: ring.id })}
+                          onClick={() => selectCell({ partyId: party.id, ringId: ring.id })}
                           className={`h-8 min-w-0 flex-1 rounded-md ${
                             on ? "ring-2 ring-brass ring-offset-1 ring-offset-surface" : ""
                           }`}
