@@ -105,8 +105,8 @@ export const statusMeta: Record<
     swatch: "var(--color-evidence)",
   },
   nuisance: {
-    label: "Complicated",
-    hint: "Circular, obstructive, or hard to get straight",
+    label: "Complex / disputed",
+    hint: "The response or process requires clarification or is disputed",
     swatch: "var(--color-nuisance)",
   },
   closed: {
@@ -115,8 +115,8 @@ export const statusMeta: Record<
     swatch: "var(--color-closed)",
   },
   suspicious: {
-    label: "Questionable",
-    hint: "The handling itself does not bear looking at",
+    label: "Handling disputed",
+    hint: "A specific handling decision is challenged; this label is not a finding of misconduct",
     swatch: "var(--color-suspicious)",
   },
   disclosed: {
@@ -150,7 +150,7 @@ export const parties: Party[] = [
     name: "Llandough Community Council",
     short: "Llandough",
     kind: "authority",
-    remit: "Clerk Paul Egan. Local minutes, the green, and the 1982 deposit.",
+    remit: "Clerk Paul Egan. Local minutes, VG41, the 1982 Penarth transfer, public participation and dissolution preservation.",
     cells: {
       open: {
         status: "closed",
@@ -160,57 +160,57 @@ export const parties: Party[] = [
         ref: "Email to the Chair, then restated 21 Sep",
         url: w(),
         detail:
-          "On 20 September 2026 the Chair wrote that clerk Paul Egan had already directed you to all the information the Council holds, and that “We have nothing more to add.” Your 21 September email answered that this is not a refusal notice. It asked only whether anything is held after the 2002 deposit to Glamorgan Archives: post-2002 minutes and files on Great House Farm (Tŷ Mawr) / Church View Close, village green VG 41, and the verge; any photographs; and what, if anything, came across from Penarth Town Council in 1982. You recorded an earlier clerk’s answer of 14 June 2026 that the minute books from 1982 were deposited with Glamorgan Archives in 2002.",
+          "On 20 September 2026 the Chair wrote that clerk Paul Egan had already directed you to all the information the Council holds, and that “We have nothing more to add.” Your 21 September email answered that this is not a refusal notice. It asked whether anything is held after the 2002 deposit to Glamorgan Archives: post-2002 minutes and files on Great House Farm (Tŷ Mawr) / Church View Close, village green VG41 and the verge; photographs; and what came across from Penarth Town Council in 1982. You recorded the Clerk’s 14 June 2026 statement that minute books from 1982 were deposited with Glamorgan Archives in 2002.",
       },
       reply: {
         status: "suspicious",
-        title: "Section 12 refusal by the clerk",
+        title: "Section 12 refusal — estimate disputed",
         date: "11 Oct 2026",
         correspondent: "Paul R. Egan, Clerk",
         ref: "FOIA s.12 — reply to the 21 Sep request",
         url: w(),
         detail:
-          "Paul Egan (clerk@llandough-cc.co.uk) refused under section 12. He priced staff time at £25 an hour, so £450 is 18 hours, then estimated 224 sets of minutes from 2002–2016. The letter says both “about 20 minutes to read each set” and “about 10 minutes to assess each set”, and reaches “over 2240 minutes” (about 37 hours). The request had not asked for a reading of fourteen years of minutes. It asked the Council to say whether post-2002 records are held. He offered a narrower window, for example 2002–2006, and said the other matters would wait for the October meeting.",
+          "Paul Egan refused under section 12. At £25 an hour, £450 represents 18 hours. The letter estimated 224 sets of minutes, said about 20 minutes to read and 10 minutes to assess each, but stated “over 2240 minutes” (about 37 hours). 224 × 30 minutes is 6,720 minutes (112 hours), while 2,240 minutes is 10 minutes per set. The request asked whether post-2002 records were held; it did not ask for a full reading of fourteen years of minutes. The Clerk suggested narrowing the period.",
       },
       chase: {
-        status: "dormant",
-        title: "Separate EIR, still unanswered",
-        date: "11–12 Oct 2026",
-        correspondent: "To the clerk",
-        ref: "VG 41 / St Dochdwy’s / 89/01396/OUT",
+        status: "evidence",
+        title: "VG41 file identified; inspection and status clarification outstanding",
+        date: "11 Nov–13 Dec 2026",
+        correspondent: "Paul Egan, Clerk",
+        ref: "VG41 file, approximately 500 items, 1983–1987; 20 Oct narrowing; 13 Dec chase",
         url: w(),
         detail:
-          "On 11 October you sent a new EIR request, to be registered on its own clock: works to village green VG 41 and the verge at St Dochdwy’s, 1970–1995, and the green provided under planning permission 89/01396/OUT. The same day and on 12 October you wrote again on preservation, the chronology, and the October meeting. No fresh reply from the clerk is in the mailbox after the section 12 letter.",
+          "On 11 November 2026 the Clerk identified a VG41 file of around 500 items covering 1983–1987, including photographs and maps, and offered copying for about £100 plus postage. You did not accept the charge and sought inspection and an itemised basis. Your 13 December chase sought decisions on outstanding matters. In the 26 December supplement you asked the Council to confirm item by item what it treats as live, withdrawn or closed, accounting for the 19 November withdrawal, the limited 23 November revocation for the WhatDoTheyKnow request, the contradictory 1 December wording and the 13 December chase. The separate 13 October request and SAR remain withdrawn.",
       },
       review: {
         status: "suspicious",
-        title: "Review asked of the same clerk",
-        date: "11 Oct 2026",
-        correspondent: "Paul Egan",
-        ref: "Internal review of the 11 Oct s.12 refusal",
+        title: "Internal review upheld the section 12 refusal",
+        date: "6 Nov 2026",
+        correspondent: "Dr Mo Misra and Councillor King",
+        ref: "Internal review of 11 Oct 2026 section 12 refusal",
         url: w(),
         detail:
-          "You asked for an internal review of the section 12 refusal on 11 October 2026, and repeated it that evening and on 12 October. The refusal notice tells you to “contact us” for that review. No other reviewer is named. No review outcome is in the mailbox. The questionable point is structural: the clerk who built the 37-hour estimate is the officer the request for review went back to.",
+          "The 6 November 2026 internal review upheld the refusal, using different figures: 15 hours for 16 years of signed minutes plus more than 3 hours for committee minutes. The review costed minutes only. It did not reconcile the three request elements, photographs and images, the 1982 transfer, indexes or correspondence, nor the VG41 file later identified on 11 November. The Environmental Information Regulations 2004 were not addressed in the correspondence described in the 26 December complaint. The review was co-conducted by the Chair and Councillor King; the subsequent complaint asks for an independent investigator.",
       },
       complaint: {
-        status: "dormant",
-        title: "Subject access, no answer yet",
-        date: "11 Oct 2026",
-        correspondent: "To the clerk",
-        ref: "SAR inside the 11 Oct bundle",
-        url: w(),
+        status: "evidence",
+        title: "Formal complaint and supplement sent",
+        date: "26 Dec 2026",
+        correspondent: "To Paul Egan; copied to Dr Mo Misra",
+        ref: "17:49 GMT complaint; 17:56 GMT supplement",
+        url: "https://mail.google.com/mail/?authuser=hywelapbuckler@gmail.com#all/thread-f:1885661959253508034",
         detail:
-          "The 11 October bundle to the clerk includes a subject access request alongside the internal review and a fresh records request. No SAR response is in the mailbox. A standards complaint, separate from the FOI review, has not been sent.",
+          "Two messages were sent on 26 December 2026: a formal complaint about the Council’s 10 December habitual, vexatious and repeated requests policy/resolution and the Clerk’s 21 December blanket correspondence bar, followed by a supplement. The supplement expressly requests an independent investigator because the Chair co-conducted the 6 November review and the Clerk’s handling is complained of. It also asks for item-by-item confirmation of live, withdrawn or closed requests. The complaint seeks the 10 December agenda, report, approved policy, minutes, resolution, votes and declarations; request-specific FOI/EIR decisions; VG41 inspection or an itemised lawful charge basis; preservation and successor-transfer assurances; and explanations of meeting participation and private-session decisions. A broader complaint to Dr Misra remains a separate unsent draft; the sent complaint says mediation through Councillor Chris Franks remains the preferred route.",
       },
       democratic: {
         status: "suspicious",
-        title: "Parked to the October meeting",
-        date: "11 Oct 2026",
-        correspondent: "Paul Egan",
-        ref: "October meeting — attendance and papers",
+        title: "10 December policy; 21 December blanket correspondence bar",
+        date: "10–21 Dec 2026",
+        correspondent: "Llandough Community Council; Paul Egan, Clerk",
+        ref: "Council meeting 10 Dec; Clerk email 21 Dec at 06:30",
         url: w(),
         detail:
-          "The clerk said the “other matters” in the 21 September email would be considered at the October meeting, and that he would send the Council’s views afterwards. You asked to attend in the proper way and to see the papers. Putting the substantive questions onto a later meeting, rather than answering whether records are held, sits with the same officer whose refusal is under review.",
+          "The Clerk reported on 21 December that the Council meeting of 10 December approved a habitual, vexatious and repeated requests policy and resolved not to respond to any further correspondence from you, directing you to the ICO. The 26 December complaint challenges this as a person-wide bar rather than request-specific decisions, and seeks the agenda, report, approved policy, minutes, exact resolution, proposers, votes, declarations of interest and the roles of officers and councillors. This entry records the reported decision and the complaint; it does not determine whether the policy or its application was lawful.",
       },
     },
   },
@@ -219,7 +219,7 @@ export const parties: Party[] = [
     name: "Vale of Glamorgan Council — FOI",
     short: "Vale FOI",
     kind: "authority",
-    remit: "Planning register, land charges, conditions, Church View Close.",
+    remit: "Planning register, land charges, conditions, Church View Close and related information-rights requests.",
     cells: {
       open: {
         status: "dormant",
@@ -229,7 +229,7 @@ export const parties: Party[] = [
         ref: "00211557, and 00210772, 00211463, 00211483, 00211484",
         url: w(),
         detail:
-          "The FOI unit acknowledged on 30 September that a request received on 28 September, reference 00211557, is being considered under FOIA and the EIR. Subject stated on the acknowledgement: Great House Farm / Church View Close — section 52 and land charges, the planning register, environmental-assessment screening, the condition 16–18 chain, and 92/00671/RES. Your later chase also names earlier open requests 00210772, 00211463, 00211483 and 00211484.",
+          "The FOI unit acknowledged on 30 September that a request received on 28 September, reference 00211557, is being considered under FOIA and the EIR. Subject: Great House Farm / Church View Close — section 52 and land charges, the planning register, environmental-assessment screening, the condition 16–18 chain, and 92/00671/RES. The later chase also names earlier requests 00210772, 00211463, 00211483 and 00211484. A separate WDTK request, 2020/01590/HYB / Vale 00212103, is tracked below under review and regulator rather than being conflated with 00211557.",
       },
       reply: {
         status: "evidence",
@@ -239,17 +239,37 @@ export const parties: Party[] = [
         ref: "Great House / Tŷ Mawr / Church View Close",
         url: w(),
         detail:
-          "On 10 October you wrote that partial disclosures have already been made on Great House Farm / Tŷ Mawr / Church View Close. That is evidence in from the FOI track. The acknowledgement itself promised an answer within 20 working days of 28 September unless the information is not held or is withheld.",
+          "On 10 October you recorded that partial disclosures had already been made on Great House Farm / Tŷ Mawr / Church View Close. The 28 September acknowledgement promised an answer within 20 working days unless information was not held or withheld.",
       },
       chase: {
-        status: "nuisance",
-        title: "Appendices C, D and E still missing",
+        status: "missing",
+        title: "Appendices C, D and E still outstanding",
         date: "10 Oct 2026",
         correspondent: "To FoiUnit@valeofglamorgan.gov.uk",
         ref: "Formal chase of 00211557 and earlier requests",
         url: w(),
         detail:
-          "Your 10 October email is a formal chase of three missing planning appendices, C, D and E. The file is open and incomplete: disclosures on one side, three appendices still not supplied on the other.",
+          "The 10 October email formally chased three missing planning appendices, C, D and E. Partial disclosures were received, but the file remained incomplete on the evidence then recorded. This is a missing-disclosure status, not a finding that the appendices were destroyed.",
+      },
+      review: {
+        status: "suspicious",
+        title: "WDTK 2020/01590/HYB / Vale 00212103 — review deadline passed",
+        date: "21 Aug–17 Nov 2026",
+        correspondent: "Vale of Glamorgan Council",
+        ref: "2020/01590/HYB; Vale 00212103",
+        url: w(),
+        detail:
+          "A separate Vale information-rights track began on 21 August 2026 under WhatDoTheyKnow reference 2020/01590/HYB and Council reference 00212103. The internal-review deadline expired on 17 November 2026. Do not merge this request with 00211557 or assume that expiry itself is an outcome. The outer follow-up date recorded for this track is 18 January 2027.",
+      },
+      regulator: {
+        status: "evidence",
+        title: "ICO escalation submitted",
+        date: "16 Dec 2026",
+        correspondent: "Information Commissioner's Office",
+        ref: "Complaint concerning WDTK 2020/01590/HYB / Vale 00212103",
+        url: w(),
+        detail:
+          "An ICO escalation concerning the separate 00212103 / WDTK 2020/01590/HYB track was filed on 16 December 2026. No ICO case reference or outcome is added here because one has not been verified in the source material used for this update. The 18 January 2027 outer follow-up date remains outstanding.",
       },
     },
   },
@@ -967,7 +987,78 @@ export const parties: Party[] = [
   },
 ];
 
-export const sampledThrough = "16 October 2026";
+export type ObligationStatus = "awaiting" | "requested" | "deadline" | "draft";
+
+export type Obligation = {
+  partyId: string;
+  title: string;
+  status: ObligationStatus;
+  detail: string;
+  deadline?: string;
+  url?: string;
+};
+
+/** Live actions and deadlines, kept distinct from the historical ring evidence. */
+export const obligations: Obligation[] = [
+  {
+    partyId: "llandough",
+    title: "Acknowledge complaint and appoint independent investigator",
+    status: "awaiting",
+    detail: "The 26 December complaint and 17:56 supplement were sent to the Clerk and copied to the Chair. Independence, investigator identity and timetable were requested.",
+    url: "https://mail.google.com/mail/?authuser=hywelapbuckler@gmail.com#all/thread-f:1885661959253508034",
+  },
+  {
+    partyId: "llandough",
+    title: "Produce the 10 December policy decision record",
+    status: "requested",
+    detail: "Agenda, report, approved policy, minutes, exact resolution, votes, declarations of interest and decision-makers requested.",
+  },
+  {
+    partyId: "llandough",
+    title: "Confirm each request's live / withdrawn / closed status",
+    status: "awaiting",
+    detail: "The supplement records the 19 November withdrawal, limited 23 November revocation, contradictory 1 December wording and 13 December chase. The 13 October request and SAR remain withdrawn.",
+  },
+  {
+    partyId: "llandough",
+    title: "Arrange VG41 file inspection or itemise the charge",
+    status: "requested",
+    detail: "Approximately 500 items from 1983–1987 were identified on 11 November. The approximately £100 copying offer plus postage was not accepted; inspection and an itemised lawful fee basis were sought.",
+  },
+  {
+    partyId: "llandough",
+    title: "Written preservation and successor-transfer undertaking",
+    status: "requested",
+    detail: "The complaint asks for a named officer, no destruction, an inventory checked against contents, and transfer of live requests and complaints to the successor authority without restarting clocks.",
+  },
+  {
+    partyId: "llandough",
+    title: "Wider substantive complaint / mediation",
+    status: "draft",
+    detail: "The broader complaint to Dr Mo Misra remains a Gmail draft and has not been sent. Mediation through Councillor Chris Franks remains the stated preferred route.",
+  },
+  {
+    partyId: "vale-foi",
+    title: "WDTK 2020/01590/HYB / Vale 00212103 — ICO escalation",
+    status: "awaiting",
+    detail: "ICO escalation filed 16 December 2026; no case reference or outcome verified in this update.",
+  },
+  {
+    partyId: "vale-foi",
+    title: "Vale 00212103 — outer follow-up date",
+    status: "deadline",
+    detail: "The internal-review deadline expired 17 November 2026. Keep the separate WDTK track open pending response to the ICO escalation.",
+    deadline: "18 Jan 2027",
+  },
+  {
+    partyId: "vale-foi",
+    title: "Planning appendices C, D and E",
+    status: "awaiting",
+    detail: "Still outstanding on the evidence recorded for Vale request 00211557.",
+  },
+];
+
+export const sampledThrough = "26 December 2026";
 
 export function dormantDetail(party: Party, ring: Ring): string {
   if (party.kind === "private" && (ring.id === "regulator" || ring.id === "democratic" || ring.id === "forum")) {
