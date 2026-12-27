@@ -1041,7 +1041,13 @@ export const obligations: Obligation[] = [
     partyId: "llandough",
     title: "Append VG41 instrument, transfer and physical-check questions to one queued draft",
     status: "requested",
-    detail: "A 26 December HubSpot agent instruction asks for these questions to be appended to the existing Llandough draft, not sent as a duplicate: identify the instrument for the green and the 1982 Penarth transfer; physically check the approximately 500-item VG41 file against its label; and give a preservation accept/reject with named officer and scope. Completion of that append has not been verified.",
+    detail: "The existing HubSpot preservation notice is letter 08. A 20 December review marked it CHANGES NEEDED and not 10/10; it must be merged with, not duplicated by, the later preservation-gap text. A 26 December HubSpot instruction asks for these questions to be appended to that single draft: identify the instrument for the green and the 1982 Penarth transfer; physically check the approximately 500-item VG41 file against its label; and give a preservation accept/reject with named officer and scope. Completion of the append is not verified. No external send is recorded; no Gmail draft for this notice was found.",
+  },
+  {
+    partyId: "llandough",
+    title: "Preservation notice letter 08 — HubSpot draft, not sent",
+    status: "draft",
+    detail: "HubSpot’s 20 December review found letter 08 already exists, marked CHANGES NEEDED and not 10/10. It must be merged with later preservation text as one recipient draft. The 26 December holder-question instruction asks for further questions to be appended. No external send is recorded and no Gmail draft for this notice was found.",
   },
   {
     partyId: "llandough",
