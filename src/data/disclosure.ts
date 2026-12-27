@@ -180,7 +180,7 @@ export const parties: Party[] = [
         ref: "VG41 file, approximately 500 items, 1983–1987; 20 Oct narrowing; 13 Dec chase",
         url: w(),
         detail:
-          "On 11 November 2026 the Clerk identified a VG41 file of around 500 items covering 1983–1987, including photographs and maps, and offered copying for about £100 plus postage. You did not accept the charge and sought inspection and an itemised basis. Your 13 December chase sought decisions on outstanding matters. In the 26 December supplement you asked the Council to confirm item by item what it treats as live, withdrawn or closed, accounting for the 19 November withdrawal, the limited 23 November revocation for the WhatDoTheyKnow request, the contradictory 1 December wording and the 13 December chase. The separate 13 October request and SAR remain withdrawn.",
+          "On 11 November 2026 the Clerk identified a VG41 file of around 500 items covering 1983–1987, including photographs and maps, and offered copying for about £100 plus postage. You did not accept the charge and sought inspection and an itemised basis. Your 13 December chase sought decisions on outstanding matters. In the 26 December supplement you asked the Council to confirm item by item what it treats as live, withdrawn or closed, accounting for the 19 November withdrawal, the limited 23 November revocation for the WhatDoTheyKnow request, the contradictory 1 December wording and the 13 December chase. The separate 13 October request and SAR remain withdrawn. A 26 December HubSpot catalogue check records 69/69 Llandough Community Council catalogue entries and 401/401 Llandough entries reviewed; it found no hit for the title instrument or 1982 transfer in the Kissed Frogs page. The VG41 term could not be read fully, so the catalogue check does not establish that the VG41 material or any instrument is absent. The 10 December minutes and policy are new catalogue leads, and their catalogue entry is not yet verified.",
       },
       review: {
         status: "suspicious",
@@ -1036,6 +1036,18 @@ export const obligations: Obligation[] = [
     title: "Wider substantive complaint / mediation",
     status: "draft",
     detail: "The broader complaint to Dr Mo Misra remains a Gmail draft and has not been sent. Mediation through Councillor Chris Franks remains the stated preferred route.",
+  },
+  {
+    partyId: "llandough",
+    title: "Append VG41 instrument, transfer and physical-check questions to one queued draft",
+    status: "requested",
+    detail: "A 26 December HubSpot agent instruction asks for these questions to be appended to the existing Llandough draft, not sent as a duplicate: identify the instrument for the green and the 1982 Penarth transfer; physically check the approximately 500-item VG41 file against its label; and give a preservation accept/reject with named officer and scope. Completion of that append has not been verified.",
+  },
+  {
+    partyId: "llandough",
+    title: "Catalogue the 26 December complaint and obtain the 10 December decision record",
+    status: "requested",
+    detail: "A 26 December HubSpot catalogue instruction asks that the two sent complaint messages be attached to the existing Llandough series. The 10 December minutes and approved policy, and a catalogue entry for the 21 December Clerk email, remain to be verified. The catalogue review counted 69/69 Llandough Community Council entries and 401/401 Llandough entries; the VG41 term was not fully readable, so absence is not established.",
   },
   {
     partyId: "vale-foi",
